@@ -5,6 +5,7 @@ import { FAQAccordion } from "@/components/FAQAccordion"
 import { FAQHeader } from "@/components/FAQHeader"
 import { BookZoomCallCTA } from "@/components/BookZoomCallCTA"
 import { WaitlistModal } from "@/components/WaitlistModal"
+import { FriendsOfYetiWhatsApp } from "@/components/FriendsOfYetiWhatsApp"
 import { useState } from "react"
 import Link from "next/link"
 import Image from "next/image"
@@ -135,6 +136,7 @@ export default function ApplicationDresdenPage() {
                 </button>
               )}
             </div>
+            <FriendsOfYetiWhatsApp />
           </div>
 
           <WaitlistModal 
